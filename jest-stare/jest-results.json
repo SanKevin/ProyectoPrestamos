@@ -1,0 +1,315 @@
+{
+  "numFailedTestSuites": 0,
+  "numFailedTests": 0,
+  "numPassedTestSuites": 2,
+  "numPassedTests": 15,
+  "numPendingTestSuites": 0,
+  "numPendingTests": 0,
+  "numRuntimeErrorTestSuites": 0,
+  "numTodoTests": 0,
+  "numTotalTestSuites": 2,
+  "numTotalTests": 15,
+  "openHandles": [],
+  "snapshot": {
+    "added": 0,
+    "didUpdate": false,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0
+  },
+  "startTime": 1756505186839,
+  "success": false,
+  "testResults": [
+    {
+      "leaks": false,
+      "numFailingTests": 0,
+      "numPassingTests": 7,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "openHandles": [],
+      "perfStats": {
+        "end": 1756505195579,
+        "runtime": 6801,
+        "slow": true,
+        "start": 1756505188778
+      },
+      "skipped": false,
+      "snapshot": {
+        "added": 0,
+        "fileDeleted": false,
+        "matched": 0,
+        "unchecked": 0,
+        "uncheckedKeys": [],
+        "unmatched": 0,
+        "updated": 0
+      },
+      "testFilePath": "C:\\Users\\kevin\\OneDrive\\Escritorio\\ProyectoPrestamos\\tests\\mayor-edad.spec.ts",
+      "testResults": [
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 21,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad >= 18 → true",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad >= 18 → true"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad < 18 → false",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 2,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad < 18 → false"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 19,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad negativa → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad negativa → error"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad NaN → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "NaN → error"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad null → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad null → error"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad undefined → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad undefined → error"
+        },
+        {
+          "ancestorTitles": [
+            "esMayorDeEdad"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "esMayorDeEdad edad string → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "edad string → error"
+        }
+      ],
+      "failureMessage": null
+    },
+    {
+      "leaks": false,
+      "numFailingTests": 0,
+      "numPassingTests": 8,
+      "numPendingTests": 0,
+      "numTodoTests": 0,
+      "openHandles": [],
+      "perfStats": {
+        "end": 1756505195680,
+        "runtime": 6899,
+        "slow": true,
+        "start": 1756505188781
+      },
+      "skipped": false,
+      "snapshot": {
+        "added": 0,
+        "fileDeleted": false,
+        "matched": 0,
+        "unchecked": 0,
+        "uncheckedKeys": [],
+        "unmatched": 0,
+        "updated": 0
+      },
+      "testFilePath": "C:\\Users\\kevin\\OneDrive\\Escritorio\\ProyectoPrestamos\\tests\\prestamo.spec.ts",
+      "testResults": [
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 14,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo estudiante → no aprueba",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "estudiante → no aprueba"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 0,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo empleado sin deudas → aprueba",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "empleado sin deudas → aprueba"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo empleado con deudas → aprueba",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "empleado con deudas → aprueba"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo retirado sin deudas → aprueba",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "retirado sin deudas → aprueba"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 1,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo retirado con deudas → no aprueba",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "retirado con deudas → no aprueba"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 15,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo ocupación inválida → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "ocupación inválida → error"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 2,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo ocupación undefined → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "ocupación undefined → error"
+        },
+        {
+          "ancestorTitles": [
+            "puedeAprobarPrestamo"
+          ],
+          "duration": 2,
+          "failureDetails": [],
+          "failureMessages": [],
+          "fullName": "puedeAprobarPrestamo persona sin campo ocupacion → error",
+          "invocations": 1,
+          "location": null,
+          "numPassingAsserts": 1,
+          "retryReasons": [],
+          "status": "passed",
+          "title": "persona sin campo ocupacion → error"
+        }
+      ],
+      "failureMessage": null
+    }
+  ],
+  "wasInterrupted": false
+}
